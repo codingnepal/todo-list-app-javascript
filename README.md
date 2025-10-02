@@ -11,10 +11,6 @@ This is an enhanced version of a simple to-do list application. In this app, you
 *   **Due Dates:** Assign a due date to each task to keep track of your deadlines.
 *   **Task Priorities:** Set a priority level (Low, Medium, or High) for each task to help you focus on what's most important.
 
-## Screenshot
-
-![App Screenshot](jules-scratch/verification/verification.png)
-
 ## Feedback
 
 If you have any feedback, please feel free to open an issue or submit a pull request.
