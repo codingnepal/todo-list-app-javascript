@@ -1,5 +1,23 @@
 /* Import Google Font - Poppins */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+:root {
+  --bg-color: #f2f2f2;
+  --primary-color: #3C87FF;
+  --secondary-color: #2D5CFE;
+  --text-color: #444444;
+  --task-bg-color: #fff;
+  --box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  --border-color: #ccc;
+}
+body.dark {
+  --bg-color: #222;
+  --primary-color: #3C87FF;
+  --secondary-color: #2D5CFE;
+  --text-color: #fff;
+  --task-bg-color: #333;
+  --box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  --border-color: #555;
+}
 *{
   margin: 0;
   padding: 0;
@@ -10,43 +28,63 @@ body{
   width: 100%;
   height: 100vh;
   overflow: hidden;
-  background: linear-gradient(135deg, #4AB1FF, #2D5CFE);
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
 }
 ::selection{
   color: #fff;
-  background: #3C87FF;
+  background: var(--primary-color);
 }
 .wrapper{
   max-width: 405px;
   padding: 28px 0 30px;
   margin: 137px auto;
-  background: #fff;
+  background: var(--task-bg-color);
   border-radius: 7px;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  box-shadow: var(--box-shadow);
 }
 .task-input{
-  height: 52px;
-  padding: 0 25px;
+  padding: 10px 25px;
   position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 .task-input img{
-  top: 50%;
+  top: 30px;
   position: absolute;
   transform: translate(17px, -50%);
 }
-.task-input input{
-  height: 100%;
-  width: 100%;
+
+.task-input input,
+.task-input select {
+  height: 40px;
   outline: none;
-  font-size: 18px;
+  font-size: 16px;
   border-radius: 5px;
-  padding: 0 20px 0 53px;
-  border: 1px solid #999;
+  padding: 0 15px;
+  border: 1px solid var(--border-color);
+  color: var(--text-color);
+  background-color: var(--task-bg-color);
 }
+
+.task-input input[type="text"] {
+  width: 100%;
+  padding-left: 53px;
+}
+
 .task-input input:focus,
 .task-input input.active{
-  padding-left: 52px;
-  border: 2px solid #3C87FF;
+  border: 2px solid var(--primary-color);
+}
+
+.task-input .input-group {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.task-input .input-group > * {
+  flex: 1;
 }
 .task-input input::placeholder{
   color: #bfbfbf;
@@ -58,19 +96,19 @@ body{
 }
 .controls{
   padding: 18px 25px;
-  border-bottom: 1px solid #ccc;
+  border-bottom: 1px solid var(--border-color);
 }
 .filters span{
   margin: 0 8px;
   font-size: 17px;
-  color: #444444;
+  color: var(--text-color);
   cursor: pointer;
 }
 .filters span:first-child{
   margin-left: 0;
 }
 .filters span.active{
-  color: #3C87FF;
+  color: var(--primary-color);
 }
 .controls .clear-btn{
   border: none;
@@ -84,7 +122,7 @@ body{
   letter-spacing: 0.3px;
   pointer-events: none;
   transition: transform 0.25s ease;
-  background: linear-gradient(135deg, #1798fb 0%, #2D5CFE 100%);
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
 }
 .clear-btn.active{
   opacity: 0.9;
@@ -125,6 +163,15 @@ body{
   margin-bottom: 0;
   border-bottom: 0;
   padding-bottom: 0;
+}
+.task.low {
+  border-left: 5px solid #5cb85c;
+}
+.task.medium {
+  border-left: 5px solid #f0ad4e;
+}
+.task.high {
+  border-left: 5px solid #d9534f;
 }
 .task-box .task label{
   display: flex;
@@ -188,6 +235,24 @@ body{
 }
 .settings li i{
   padding-right: 8px;
+}
+.theme-toggler {
+  background-color: #cfcece;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 25px;
+  width: 50px;
+  border-radius: 50px;
+  cursor: pointer;
+  padding: 5px;
+}
+.theme-toggler .material-symbols-outlined {
+  font-size: 18px;
+  color: #fff;
+}
+.theme-toggler .material-symbols-outlined:last-child {
+  color: #3C87FF;
 }
 
 @media (max-width: 400px) {
