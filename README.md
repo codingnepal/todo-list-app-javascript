@@ -1,27 +1,20 @@
-
 # Todo List App in JavaScript
 
-In this todo app, you can easily add, edit, or delete your task. There are filters button too that helps you to filter your tasks. The tasks you added on this todo app will be stored in the browser local storage so, it won't be removed on page refresh or tab close.
- 
- [View Live Demo](https://codingnepalweb.com/demos/todo-list-app-javascript/)
- 
- [Watch it on YouTube](https://youtu.be/2QIMUBilooc)
+This is an enhanced version of a simple to-do list application. In this app, you can easily add, edit, or delete your tasks. The app includes several new features to make it more powerful and user-friendly.
 
-## Screenshots
+## Features
 
-![App Screenshot](https://img.youtube.com/vi/2QIMUBilooc/maxresdefault.jpg)
+*   **Add, Edit, and Delete Tasks:** Basic to-do list functionality to manage your tasks.
+*   **Filters:** Filter tasks by their status (All, Pending, Completed) and priority (Low, Medium, High).
+*   **Local Storage:** All tasks are saved in your browser's local storage, so they persist even after you close the tab or refresh the page.
+*   **Dark/Light Theme:** Switch between a light and dark theme for a comfortable viewing experience. Your theme preference is also saved in local storage.
+*   **Due Dates:** Assign a due date to each task to keep track of your deadlines.
+*   **Task Priorities:** Set a priority level (Low, Medium, or High) for each task to help you focus on what's most important.
 
+## Screenshot
 
-## Related
-
-Here are some related projects
-
-[Drag & Drop File Upload Feature](https://www.youtube.com/watch?v=0HCiH4Tk04I)
-
-[Memory Card Game in JavaScript](https://www.youtube.com/watch?v=DABkhfsBAWw)
-
-[Build A Weather App in Javascript](https://www.youtube.com/watch?v=c1r-NqYkFPc)
+![App Screenshot](jules-scratch/verification/verification.png)
 
 ## Feedback
 
-If you have any feedback, please reach out to me at contact@codingnepalweb.com
+If you have any feedback, please feel free to open an issue or submit a pull request.

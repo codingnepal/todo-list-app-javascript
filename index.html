@@ -8,20 +8,33 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- Iconscout Link For Icons -->
     <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
   </head>
   <body>
     <div class="wrapper">
       <div class="task-input">
         <img src="bars-icon.svg" alt="icon">
         <input type="text" placeholder="Add a new task">
+        <input type="date" class="due-date">
+        <select class="priority-select">
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high">High</option>
+        </select>
       </div>
       <div class="controls">
         <div class="filters">
           <span class="active" id="all">All</span>
           <span id="pending">Pending</span>
           <span id="completed">Completed</span>
+          <span id="low">Low</span>
+          <span id="medium">Medium</span>
+          <span id="high">High</span>
         </div>
         <button class="clear-btn">Clear All</button>
+        <div class="theme-toggler">
+          <span class="material-symbols-outlined">light_mode</span>
+        </div>
       </div>
       <ul class="task-box"></ul>
     </div>
